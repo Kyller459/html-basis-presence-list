@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche d'appel </title>
+    <link rel="Stylecheet"   href="c.css">
+</head>
+<body>
+    <h1>Creer une fiche d'appel</h1>
+    <form id="ficheform">
+      <strong><label for="classe">Classe:</label></strong>
+      <select id="classe" required>
+        <option value="">--Choisir une classe--</option>
+        <option value="Licence1">Licence1</option>
+        <option value="Licence2">Licence2</option>
+        <option value="Licence3">Licence3</option>
+        <option value="Master1">Master1</option>
+        <option value="Master2">Master2</option>
+      </select>
+      <strong><label for="filiere">Filiere:</label></strong>
+       <select id="filiere" required>
+        <option value="">--Choisir une filiere--</option>
+            <optgroup label="INFORMATIQUE">
+               <option>GL</option>
+               <option>RSI</option>
+               <option>IWD</option>
+            </optgroup>
+            <optgroup label="COMMERCIALLE">
+                <option>CGE</option>
+                <option>SI</option>
+                <option>ACCOUNTNG</option>
+            </optgroup>
+            <optgroup label="TECHNIQUE">
+                <option>BAT</option>
+                <option>GT</option>
+                <option>MECA</option>
+            </optgroup>
+      </select>
+      <strong><label for="date">Date:</label></strong>
+      <input type="date" id="date" required>
+
+      <button type="submit">Creer la fiche</button>
+    </form>
+
+    <div id="ficheResult">
+        <h2>Fiche d'appel Creer</h2>
+        <P><strong>Classe:</strong><span id="resClasse"></span></P>
+        <P><strong>Filiere:</strong><span id="resFiliere"></span></P>
+        <P><strong>Date:</strong><span id="resDate"></span></P>
+    </div>
+      <script src="j.js"></script>
+</body>
+</html>
